@@ -1,7 +1,7 @@
 function formatFullName(firstname, lastname) { // Created the function here
     if (!lastname || !firstname) // Purpose here is to declare if lastname or firstname are missing..
-    return "Invalid Name Input" // Then to return "Invaild Name Input"
-    else return `${lastname} ${firstname}` // But if lastname and firstname are not missing then to return the string
+        return "Invalid Name Input" // Then to return "Invaild Name Input"
+        else return `${lastname} ${firstname}` // But if lastname and firstname are not missing then to return the string
     }
 
 
@@ -24,5 +24,16 @@ return totalCost // Returns total cost
 
 
 
+function checkEligibility(age, isEmployed) { // Created the function here
+if (age > 18 && isEmployed) // Checks if you are older than 18 and are employed... 
+    return "You are Eligible" // That you are eligible
+else if (age > 18 || !isEmployed) // Checks if you are over 18 but not employed... 
+    return "You are conditionally Eligible" // that you are conditonally eligible
+else (age <= 18 && isEmployed) // Checks if you are 18 or younger if even you're employed...  
+    return "You are not Eligible" // that you are not eligible
+}
+
+
+// console.log(checkEligibility(12, true))
 
 
